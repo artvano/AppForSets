@@ -14,7 +14,7 @@ cd App_for_sets
 2. Создайте и активируйте виртуальное окружение:
 ```bash
 py -m venv .venv
-.venv\Scripts\Activate.ps1
+.\.venv\Scripts\Activate.ps1
 ```
 3. Установите зависимости:
 ```bash
